@@ -8,7 +8,7 @@ Pendiri **KAS77** berbasis di Jakarta, Indonesia. Saya berbagi catatan terbuka, 
 - **Dokumentasi & Panduan:** catatan praktis yang mudah diikuti untuk pengguna sehari-hari.
 
 ## Tautan Resmi
-- Website: [kas77cs.com](https://kas77cs.com)
+- Website: [KAS77](https://telegra.ph/Catatan-Pemula-Pengalaman-Pertama-Coba-Platform-KAS77-12-28)
 - Portofolio Desain: [Behance](https://www.behance.net/jayalexander-kas77)
 - Publikasi Panduan: [MagCloud](https://www.magcloud.com/user/kas77)
 - Audio & Musik: [SoundCloud](https://soundcloud.com/kas77id)
